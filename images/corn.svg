@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>Corn</title>
+<rect width="640" height="360" fill="#223d2f"/>
+<ellipse cx="320" cy="310" rx="260" ry="34" fill="#1a3226"/>
+<g fill="#7bb661">
+<path d="M320 292 Q214 260 198 150 Q274 172 320 292"/><path d="M320 292 Q426 260 442 150 Q366 172 320 292"/>
+</g>
+<rect x="282" y="92" width="76" height="204" rx="38" fill="#f2c14e"/>
+<g fill="#d9a532">
+<circle cx="300" cy="124" r="6"/><circle cx="340" cy="124" r="6"/><circle cx="320" cy="146" r="6"/>
+<circle cx="300" cy="168" r="6"/><circle cx="340" cy="168" r="6"/><circle cx="320" cy="190" r="6"/>
+<circle cx="300" cy="212" r="6"/><circle cx="340" cy="212" r="6"/><circle cx="320" cy="234" r="6"/>
+<circle cx="300" cy="256" r="6"/><circle cx="340" cy="256" r="6"/>
+</g>
+<path d="M320 92 Q296 62 268 58 Q292 96 320 92" fill="#7bb661"/>
+</svg>

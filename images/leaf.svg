@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>Crop leaf</title>
+<rect width="640" height="360" fill="#223d2f"/>
+<ellipse cx="320" cy="310" rx="260" ry="34" fill="#1a3226"/>
+<path d="M180 270 Q230 100 460 92 Q420 262 180 270" fill="#7bb661"/>
+<path d="M180 270 Q320 184 460 92" fill="none" stroke="#b7e39d" stroke-width="10" stroke-linecap="round"/>
+<g fill="none" stroke="#b7e39d" stroke-width="7" stroke-linecap="round">
+<path d="M250 226 L240 170"/><path d="M300 200 L298 142"/><path d="M350 172 L360 122"/><path d="M396 140 L414 106"/>
+<path d="M252 222 L312 246"/><path d="M304 194 L364 214"/><path d="M352 166 L406 184"/>
+</g>
+</svg>

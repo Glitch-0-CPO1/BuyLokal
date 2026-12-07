@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>Sweet potato</title>
+<rect width="640" height="360" fill="#223d2f"/>
+<ellipse cx="320" cy="310" rx="260" ry="34" fill="#1a3226"/>
+<g fill="#c78b5b">
+<ellipse cx="250" cy="210" rx="106" ry="58" transform="rotate(-18 250 210)"/>
+<ellipse cx="390" cy="220" rx="112" ry="60" transform="rotate(16 390 220)"/>
+<ellipse cx="320" cy="270" rx="92" ry="48" transform="rotate(-6 320 270)"/>
+</g>
+<g fill="none" stroke="#a56e45" stroke-width="7" stroke-linecap="round">
+<path d="M190 192 Q246 220 310 226"/><path d="M332 196 Q390 226 452 244"/><path d="M250 270 Q318 288 392 268"/>
+</g>
+<g fill="#7bb661">
+<path d="M382 164 Q406 112 446 104 Q432 150 382 164"/><path d="M392 168 Q438 134 476 142 Q444 178 392 168"/>
+</g>
+</svg>

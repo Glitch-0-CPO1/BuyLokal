@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>Cabbage</title>
+<rect width="640" height="360" fill="#223d2f"/>
+<ellipse cx="320" cy="310" rx="260" ry="34" fill="#1a3226"/>
+<circle cx="320" cy="195" r="112" fill="#7bb661"/>
+<circle cx="320" cy="195" r="88" fill="#92cf78"/>
+<circle cx="320" cy="195" r="62" fill="#b7e39d"/>
+<g fill="none" stroke="#5f9f4b" stroke-width="8" stroke-linecap="round">
+<path d="M320 107 Q250 150 320 283"/><path d="M320 107 Q390 150 320 283"/>
+<path d="M232 195 Q320 130 408 195"/><path d="M232 195 Q320 260 408 195"/>
+</g>
+<g fill="#4f8a3e">
+<path d="M238 112 Q208 76 178 82 Q198 126 238 112"/><path d="M402 112 Q432 76 462 82 Q442 126 402 112"/>
+</g>
+</svg>
