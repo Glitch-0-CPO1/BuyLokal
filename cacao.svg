@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>Cacao beans</title>
+<rect width="640" height="360" fill="#223d2f"/>
+<ellipse cx="320" cy="310" rx="260" ry="34" fill="#1a3226"/>
+<g fill="#b45b5b">
+<ellipse cx="232" cy="190" rx="72" ry="104" transform="rotate(-28 232 190)"/>
+<ellipse cx="390" cy="186" rx="72" ry="104" transform="rotate(26 390 186)"/>
+</g>
+<g fill="none" stroke="#7d3f3f" stroke-width="8" stroke-linecap="round">
+<path d="M206 108 Q252 190 268 266"/><path d="M360 108 Q380 190 424 266"/>
+</g>
+<g fill="#8d5b3d">
+<ellipse cx="292" cy="272" rx="28" ry="18" transform="rotate(-20 292 272)"/>
+<ellipse cx="334" cy="278" rx="28" ry="18" transform="rotate(18 334 278)"/>
+<ellipse cx="314" cy="244" rx="26" ry="17" transform="rotate(-8 314 244)"/>
+</g>
+</svg>

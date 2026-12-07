@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>Rice</title>
+<rect width="640" height="360" fill="#223d2f"/>
+<ellipse cx="320" cy="310" rx="260" ry="34" fill="#1a3226"/>
+<g fill="none" stroke="#7bb661" stroke-width="9" stroke-linecap="round">
+<path d="M320 246 Q320 170 320 104"/><path d="M320 150 Q272 118 248 128"/><path d="M320 150 Q368 118 392 128"/>
+<path d="M320 194 Q278 166 258 176"/><path d="M320 194 Q362 166 382 176"/>
+</g>
+<g fill="#f2c14e">
+<ellipse cx="250" cy="128" rx="16" ry="7" transform="rotate(-28 250 128)"/><ellipse cx="392" cy="128" rx="16" ry="7" transform="rotate(28 392 128)"/>
+<ellipse cx="258" cy="176" rx="14" ry="6" transform="rotate(-24 258 176)"/><ellipse cx="382" cy="176" rx="14" ry="6" transform="rotate(24 382 176)"/>
+</g>
+<path d="M200 242 Q320 214 440 242 Q420 318 320 318 Q220 318 200 242" fill="#b0c9b8"/>
+<ellipse cx="320" cy="242" rx="120" ry="26" fill="#e8f0ea"/>
+<g fill="#f2c14e">
+<ellipse cx="284" cy="238" rx="16" ry="6" transform="rotate(-18 284 238)"/><ellipse cx="320" cy="232" rx="16" ry="6"/><ellipse cx="356" cy="238" rx="16" ry="6" transform="rotate(18 356 238)"/>
+<ellipse cx="302" cy="252" rx="16" ry="6" transform="rotate(12 302 252)"/><ellipse cx="340" cy="252" rx="16" ry="6" transform="rotate(-12 340 252)"/>
+</g>
+</svg>

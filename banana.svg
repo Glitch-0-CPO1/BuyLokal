@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>Banana</title>
+<rect width="640" height="360" fill="#223d2f"/>
+<ellipse cx="320" cy="310" rx="260" ry="34" fill="#1a3226"/>
+<g fill="none" stroke="#f2c14e" stroke-width="34" stroke-linecap="round">
+<path d="M222 120 Q250 270 392 264"/><path d="M270 108 Q298 258 440 252"/><path d="M318 104 Q346 250 488 240"/>
+</g>
+<g fill="none" stroke="#d9a532" stroke-width="8" stroke-linecap="round">
+<path d="M246 146 Q276 248 370 252"/><path d="M294 132 Q326 238 418 240"/><path d="M342 128 Q374 232 466 228"/>
+</g>
+<g fill="#7bb661">
+<path d="M190 104 Q222 70 250 100 Q222 124 190 104"/><path d="M212 92 Q244 58 276 88 Q246 112 212 92"/>
+</g>
+</svg>

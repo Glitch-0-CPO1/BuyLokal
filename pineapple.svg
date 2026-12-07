@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>Pineapple</title>
+<rect width="640" height="360" fill="#223d2f"/>
+<ellipse cx="320" cy="310" rx="260" ry="34" fill="#1a3226"/>
+<g fill="#7bb661">
+<path d="M320 142 Q280 80 246 66 Q272 124 320 142"/><path d="M320 142 Q320 70 320 52 Q340 104 320 142"/>
+<path d="M320 142 Q360 80 394 66 Q368 124 320 142"/><path d="M290 146 Q244 104 216 106 Q248 146 290 146"/>
+<path d="M350 146 Q396 104 424 106 Q392 146 350 146"/>
+</g>
+<ellipse cx="320" cy="218" rx="82" ry="104" fill="#f2c14e"/>
+<g fill="none" stroke="#d9a532" stroke-width="6">
+<path d="M250 186 H390"/><path d="M244 218 H396"/><path d="M250 250 H390"/>
+<path d="M282 124 L278 306"/><path d="M320 116 V314"/><path d="M358 124 L362 306"/>
+</g>
+</svg>
