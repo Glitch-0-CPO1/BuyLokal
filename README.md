@@ -46,9 +46,9 @@ BuyLokal/
 1. Keep all files in one folder.
 2. Open `index.html` (or any of the pages) in a modern browser (double-click it), or serve the folder with a simple local server such as `python -m http.server` and visit the shown address.
 3. Use a demo account or “Continue as guest”:
-   - Buyer: `osten@example.com` / `demo123`
+   - Buyer: `zirk@gmail.com.com` / `demo123`
    - Farmer: `maria@example.com` / `demo123`
-   - Other demo accounts: `hao@example.com`, `jg@example.com`, `jose@example.com` — password `demo123`.
+   - Other demo accounts: `Gyow@example.com`, `jay@example.com`, `jose@example.com` — password `demo123`.
 4. Data is stored under `bl_` keys in this browser's localStorage. Profile → “Reset demo data” restores the starting records, including demo inquiries and alerts.
 
 ## Mobile check
